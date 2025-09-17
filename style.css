@@ -1,0 +1,142 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #333;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar li {
+  margin: 0 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  padding: 14px 10px;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #555;
+  border-radius: 5px;
+}
+
+/* Section common styling */
+section {
+  padding: 80px 20px;
+  text-align: center;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Home Section */
+#home {
+  background-color: #f2f2f2;
+}
+
+#home h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+}
+
+#home p {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Saiket Systems Section */
+#saiket {
+  background-color: #e6f0ff;
+}
+
+#saiket h2 {
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+#saiket p {
+  color: #333;
+  max-width: 700px;
+  margin: 10px auto;
+}
+
+/* Services Section */
+#services {
+  background-color: #f9f9f9;
+}
+
+#services h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+#services p {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Contact Section */
+#contact {
+  background-color: #e6e6e6;
+}
+
+#contact h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+#contact p {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.contact-info {
+  list-style: none;
+  margin-top: 20px;
+  padding: 0;
+}
+
+.contact-info li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+.contact-info a {
+  color: #1a73e8;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.contact-info a:hover {
+  color: #0b52c1;
+  text-decoration: underline;
+}
+/* Logo dans Home */
+.home-logo {
+  width: 150px;        /* largeur du logo */
+  height: auto;        /* hauteur automatique pour garder les proportions */
+  display: block;
+  margin: 0 auto 20px; /* centré horizontalement avec espace dessous */
+}
